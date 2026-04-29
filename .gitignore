@@ -1,0 +1,14 @@
+.env
+.claude/
+__pycache__/
+*.pyc
+screenshots/*
+!screenshots/.gitkeep
+reports/*
+!reports/.gitkeep
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
